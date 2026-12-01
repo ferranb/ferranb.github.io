@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 114.702,
+        "hm3": 114.429,
         "hm3_maxim": 165.81,
-        "pct": 69.177,
+        "pct": 69.012,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -47,18 +47,18 @@
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 195.779,
+        "hm3": 196.011,
         "hm3_maxim": 223.58,
-        "pct": 87.566,
+        "pct": 87.669,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.09,
+        "hm3": 1.109,
         "hm3_maxim": 1.3,
-        "pct": 83.846,
+        "pct": 85.308,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -92,9 +92,9 @@
     {
         "nom": "Riudecanyes (riera de Riudecanyes)",
         "comput_conques_internes": true,
-        "hm3": 1.391,
+        "hm3": 1.389,
         "hm3_maxim": 5.32,
-        "pct": 26.147,
+        "pct": 26.109,
         "fase_emoji": "\ud83d\udfe1",
         "fase_nom": "Fase d'alerta"
     }
