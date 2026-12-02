@@ -29,36 +29,36 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 114.072,
+        "hm3": 113.955,
         "hm3_maxim": 165.81,
-        "pct": 68.797,
+        "pct": 68.726,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Darnius Boadella (Muga)",
         "comput_conques_internes": true,
-        "hm3": 38.174,
+        "hm3": 38.147,
         "hm3_maxim": 63.3,
-        "pct": 60.306,
+        "pct": 60.264,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 196.35,
+        "hm3": 196.453,
         "hm3_maxim": 223.58,
-        "pct": 87.821,
+        "pct": 87.867,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.03,
+        "hm3": 1.051,
         "hm3_maxim": 1.3,
-        "pct": 79.231,
+        "pct": 80.846,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
