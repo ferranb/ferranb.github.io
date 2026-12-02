@@ -2,9 +2,9 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.811,
+        "hm3": 1.81,
         "hm3_maxim": 3.37,
-        "pct": 53.739,
+        "pct": 53.709,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 113.978,
+        "hm3": 113.997,
         "hm3_maxim": 165.81,
-        "pct": 68.74,
+        "pct": 68.752,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -56,9 +56,9 @@
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 0.996,
+        "hm3": 0.976,
         "hm3_maxim": 1.3,
-        "pct": 76.615,
+        "pct": 75.077,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
