@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 110.374,
+        "hm3": 110.416,
         "hm3_maxim": 165.81,
-        "pct": 66.567,
+        "pct": 66.592,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -56,9 +56,9 @@
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.061,
+        "hm3": 1.053,
         "hm3_maxim": 1.3,
-        "pct": 81.615,
+        "pct": 81.0,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
