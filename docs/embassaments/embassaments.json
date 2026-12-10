@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.827,
+        "hm3": 1.83,
         "hm3_maxim": 3.37,
-        "pct": 54.214,
+        "pct": 54.303,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.656,
+        "hm3": 62.663,
         "hm3_maxim": 71.56,
-        "pct": 87.557,
+        "pct": 87.567,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,18 +29,18 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 108.398,
+        "hm3": 108.402,
         "hm3_maxim": 165.81,
-        "pct": 65.375,
+        "pct": 65.377,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Darnius Boadella (Muga)",
         "comput_conques_internes": true,
-        "hm3": 37.886,
+        "hm3": 37.931,
         "hm3_maxim": 63.3,
-        "pct": 59.852,
+        "pct": 59.923,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
@@ -56,9 +56,9 @@
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.07,
+        "hm3": 1.053,
         "hm3_maxim": 1.3,
-        "pct": 82.308,
+        "pct": 81.0,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -74,9 +74,9 @@
     {
         "nom": "Gai\u00e0 (Gai\u00e0)",
         "comput_conques_internes": false,
-        "hm3": 1.355,
+        "hm3": 1.354,
         "hm3_maxim": 59.4,
-        "pct": 2.281,
+        "pct": 2.279,
         "fase_emoji": "\ud83d\udd34",
         "fase_nom": "Fase d'emerg\u00e8cnia"
     },
@@ -92,9 +92,9 @@
     {
         "nom": "Riudecanyes (riera de Riudecanyes)",
         "comput_conques_internes": true,
-        "hm3": 1.328,
+        "hm3": 1.327,
         "hm3_maxim": 5.32,
-        "pct": 24.962,
+        "pct": 24.944,
         "fase_emoji": "\ud83d\udfe0",
         "fase_nom": "Fase d'excepcionalitat"
     }
