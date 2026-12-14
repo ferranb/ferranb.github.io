@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.826,
+        "hm3": 1.828,
         "hm3_maxim": 3.37,
-        "pct": 54.184,
+        "pct": 54.243,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.758,
+        "hm3": 62.761,
         "hm3_maxim": 71.56,
-        "pct": 87.7,
+        "pct": 87.704,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 106.209,
+        "hm3": 106.223,
         "hm3_maxim": 165.81,
-        "pct": 64.055,
+        "pct": 64.063,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -56,18 +56,18 @@
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.059,
+        "hm3": 1.048,
         "hm3_maxim": 1.3,
-        "pct": 81.462,
+        "pct": 80.615,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Sant Pon\u00e7 (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 21.158,
+        "hm3": 21.145,
         "hm3_maxim": 24.41,
-        "pct": 86.678,
+        "pct": 86.624,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -92,9 +92,9 @@
     {
         "nom": "Riudecanyes (riera de Riudecanyes)",
         "comput_conques_internes": true,
-        "hm3": 1.296,
+        "hm3": 1.294,
         "hm3_maxim": 5.32,
-        "pct": 24.361,
+        "pct": 24.323,
         "fase_emoji": "\ud83d\udfe0",
         "fase_nom": "Fase d'excepcionalitat"
     }
