@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.933,
+        "hm3": 1.932,
         "hm3_maxim": 3.37,
-        "pct": 57.359,
+        "pct": 57.329,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.851,
+        "hm3": 62.861,
         "hm3_maxim": 71.56,
-        "pct": 87.83,
+        "pct": 87.844,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 103.913,
+        "hm3": 103.931,
         "hm3_maxim": 165.81,
-        "pct": 62.67,
+        "pct": 62.681,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -47,18 +47,18 @@
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 204.018,
+        "hm3": 204.055,
         "hm3_maxim": 223.58,
-        "pct": 91.251,
+        "pct": 91.267,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.023,
+        "hm3": 1.009,
         "hm3_maxim": 1.3,
-        "pct": 78.692,
+        "pct": 77.615,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
