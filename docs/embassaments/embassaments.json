@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.899,
+        "hm3": 1.898,
         "hm3_maxim": 3.37,
-        "pct": 56.35,
+        "pct": 56.32,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.878,
+        "hm3": 62.871,
         "hm3_maxim": 71.56,
-        "pct": 87.868,
+        "pct": 87.858,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,36 +29,36 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 104.01,
+        "hm3": 103.992,
         "hm3_maxim": 165.81,
-        "pct": 62.728,
+        "pct": 62.718,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Darnius Boadella (Muga)",
         "comput_conques_internes": true,
-        "hm3": 37.738,
+        "hm3": 37.727,
         "hm3_maxim": 63.3,
-        "pct": 59.618,
+        "pct": 59.6,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 203.902,
+        "hm3": 203.886,
         "hm3_maxim": 223.58,
-        "pct": 91.199,
+        "pct": 91.192,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.017,
+        "hm3": 1.008,
         "hm3_maxim": 1.3,
-        "pct": 78.231,
+        "pct": 77.538,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
