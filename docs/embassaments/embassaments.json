@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.843,
+        "hm3": 1.841,
         "hm3_maxim": 3.37,
-        "pct": 54.688,
+        "pct": 54.629,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.953,
+        "hm3": 62.951,
         "hm3_maxim": 71.56,
-        "pct": 87.972,
+        "pct": 87.97,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 104.665,
+        "hm3": 104.687,
         "hm3_maxim": 165.81,
-        "pct": 63.123,
+        "pct": 63.137,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -47,36 +47,36 @@
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 202.93,
+        "hm3": 202.92,
         "hm3_maxim": 223.58,
-        "pct": 90.764,
+        "pct": 90.759,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.137,
+        "hm3": 1.126,
         "hm3_maxim": 1.3,
-        "pct": 87.462,
+        "pct": 86.615,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Sant Pon\u00e7 (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 20.616,
+        "hm3": 20.603,
         "hm3_maxim": 24.41,
-        "pct": 84.457,
+        "pct": 84.404,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Gai\u00e0 (Gai\u00e0)",
         "comput_conques_internes": false,
-        "hm3": 1.321,
+        "hm3": 1.32,
         "hm3_maxim": 59.4,
-        "pct": 2.224,
+        "pct": 2.222,
         "fase_emoji": "\ud83d\udd34",
         "fase_nom": "Fase d'emerg\u00e8cnia"
     },
