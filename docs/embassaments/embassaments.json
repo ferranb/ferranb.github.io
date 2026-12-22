@@ -11,27 +11,27 @@
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.966,
+        "hm3": 62.946,
         "hm3_maxim": 71.56,
-        "pct": 87.99,
+        "pct": 87.963,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "La Baells (Llobregat)",
         "comput_conques_internes": true,
-        "hm3": 96.359,
+        "hm3": 96.392,
         "hm3_maxim": 108.71,
-        "pct": 88.639,
+        "pct": 88.669,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 104.502,
+        "hm3": 104.485,
         "hm3_maxim": 165.81,
-        "pct": 63.025,
+        "pct": 63.015,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -47,18 +47,18 @@
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 203.104,
+        "hm3": 203.141,
         "hm3_maxim": 223.58,
-        "pct": 90.842,
+        "pct": 90.858,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.106,
+        "hm3": 1.116,
         "hm3_maxim": 1.3,
-        "pct": 85.077,
+        "pct": 85.846,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -92,9 +92,9 @@
     {
         "nom": "Riudecanyes (riera de Riudecanyes)",
         "comput_conques_internes": true,
-        "hm3": 1.234,
+        "hm3": 1.233,
         "hm3_maxim": 5.32,
-        "pct": 23.195,
+        "pct": 23.177,
         "fase_emoji": "\ud83d\udfe0",
         "fase_nom": "Fase d'excepcionalitat"
     }
