@@ -1,9 +1,9 @@
-🔵 Conques Internes: 536,149hm³ (màx 678,07 hm3) (79,070%)
+🔵 Conques Internes: 536,120hm³ (màx 678,07 hm3) (79,066%)
 
-🟠 Riudecanyes: 1,221hm³ de 5,32hm³  (22,951%)
-🟢 Foix: 1,829hm³ de 3,37hm³  (54,273%)
+🟠 Riudecanyes: 1,219hm³ de 5,32hm³  (22,914%)
+🟢 Foix: 1,828hm³ de 3,37hm³  (54,243%)
 🟢 Darnius Boadella: 37,609hm³ de 63,3hm³  (59,414%)
-🔵 Sau: 104,489hm³ de 165,81hm³  (63,017%)
+🔵 Sau: 104,463hm³ de 165,81hm³  (63,002%)
 🔵 Siurana: 8,529hm³ de 12,01hm³  (71,016%)
 🔵 Sant Ponç: 20,450hm³ de 24,41hm³  (83,777%)
 🔵 La Llosa del Cavall: 62,914hm³ de 71,56hm³  (87,918%)
