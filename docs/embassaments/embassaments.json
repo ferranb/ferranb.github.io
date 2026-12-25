@@ -47,18 +47,18 @@
     {
         "nom": "Susqueda (Ter)",
         "comput_conques_internes": true,
-        "hm3": 202.783,
+        "hm3": 202.756,
         "hm3_maxim": 223.58,
-        "pct": 90.698,
+        "pct": 90.686,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 1.084,
+        "hm3": 1.075,
         "hm3_maxim": 1.3,
-        "pct": 83.385,
+        "pct": 82.692,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
