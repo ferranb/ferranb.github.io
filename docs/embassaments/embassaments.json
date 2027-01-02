@@ -2,18 +2,18 @@
     {
         "nom": "Foix (Foix)",
         "comput_conques_internes": true,
-        "hm3": 1.79,
+        "hm3": 1.787,
         "hm3_maxim": 3.37,
-        "pct": 53.116,
+        "pct": 53.027,
         "fase_emoji": "\ud83d\udfe2",
         "fase_nom": "Fase de pre-alerta"
     },
     {
         "nom": "La Llosa del Cavall (Cardener)",
         "comput_conques_internes": true,
-        "hm3": 62.491,
+        "hm3": 62.498,
         "hm3_maxim": 71.56,
-        "pct": 87.327,
+        "pct": 87.337,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -29,9 +29,9 @@
     {
         "nom": "Sau (Ter)",
         "comput_conques_internes": true,
-        "hm3": 106.125,
+        "hm3": 106.152,
         "hm3_maxim": 165.81,
-        "pct": 64.004,
+        "pct": 64.02,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -56,9 +56,9 @@
     {
         "nom": "Pasteral (Ter)",
         "comput_conques_internes": false,
-        "hm3": 0.964,
+        "hm3": 0.957,
         "hm3_maxim": 1.3,
-        "pct": 74.154,
+        "pct": 73.615,
         "fase_emoji": "\ud83d\udd35",
         "fase_nom": "Fase de normalitat"
     },
@@ -74,9 +74,9 @@
     {
         "nom": "Gai\u00e0 (Gai\u00e0)",
         "comput_conques_internes": false,
-        "hm3": 1.245,
+        "hm3": 1.244,
         "hm3_maxim": 59.4,
-        "pct": 2.096,
+        "pct": 2.094,
         "fase_emoji": "\ud83d\udd34",
         "fase_nom": "Fase d'emerg\u00e8cnia"
     },
